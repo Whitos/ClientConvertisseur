@@ -1,0 +1,26 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<!-- Version .NET et SDK identiques à ton projet WinUI -->
+		<TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+		<WindowsSdkPackageVersion>10.0.19041.38</WindowsSdkPackageVersion>
+
+		<!-- Forcer x64 car WinUI ne fonctionne pas avec AnyCPU -->
+		<Platforms>x64</Platforms>
+		<PlatformTarget>x64</PlatformTarget>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<!-- Références MSTest -->
+		<PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.9.0" />
+		<PackageReference Include="MSTest.TestAdapter" Version="3.2.2" />
+		<PackageReference Include="MSTest.TestFramework" Version="3.2.2" />
+		<PackageReference Include="coverlet.collector" Version="6.0.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<!-- Référence vers ton projet WinUI -->
+		<ProjectReference Include="..\ClientConvertisseurV2\ClientConvertisseurV2.csproj" />
+	</ItemGroup>
+
+</Project>
